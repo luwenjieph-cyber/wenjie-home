@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wenjie Lu | Civil Engineering, Game Development &amp; Online Arcade</title>
-<meta name="description" content="Explore Wenjie Lu’s civil engineering projects and game development work, or play games directly in your browser.">
+<title>Wenjie Lu | Civil Engineering, CV &amp; Online Arcade</title>
+<meta name="description" content="Browse Wenjie Lu’s civil engineering projects, read his CV or play games online.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#101415">
 <link rel="canonical" href="https://luwenjieph-cyber.github.io/wenjie-home/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://luwenjieph-cyber.github.io/wenjie-home/">
-<meta property="og:title" content="Wenjie Lu | Civil Engineering, Game Development &amp; Online Arcade">
-<meta property="og:description" content="Explore my engineering projects and game development work, or play a game in your browser.">
+<meta property="og:title" content="Wenjie Lu | Civil Engineering, CV &amp; Online Arcade">
+<meta property="og:description" content="Browse my engineering projects, read my CV or play a game in your browser.">
 <meta property="og:image" content="https://luwenjieph-cyber.github.io/wenjie-home/preview.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Wenjie Lu — Civil Engineering, Game Development and Online Arcade">
+<meta property="og:image:alt" content="Wenjie Lu — Civil Engineering, CV and Online Arcade">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="w-32.png" sizes="32x32">
 <link rel="icon" href="w-dark.svg" type="image/svg+xml">
@@ -39,6 +39,16 @@ a{--tone:#ffb149;isolation:isolate;overflow:hidden;position:relative;flex:1;min-
 a img,a::before{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 a::before{content:"";z-index:-1;background:linear-gradient(transparent 36%,#060b1040 54%,#060b10eb 85%,#060b10)}
 #civil img{object-position:58% center}
+#about{background:#fff}
+#about img{inset:0;width:100%;height:auto;max-height:none;transform:none}
+
+#about::before{background:linear-gradient(transparent 31%,#07151933 48%,#071416fa 82%,#071416)}
+@media(max-width:900px){
+ #about::before{background:linear-gradient(transparent 20%,#071416c9 67%,#071416)}
+}
+@media(min-width:600px) and (max-height:550px){
+ 
+}
 #arcade{--tone:#bafe84}
 #arcade img{object-position:50% 35%}
 .title{justify-content:space-between;font-weight:700;font-size:clamp(20px,2.1vw,30px);line-height:1.2;letter-spacing:-.035em;text-wrap:balance}
@@ -50,7 +60,7 @@ a:hover,a:focus-visible,select:focus-visible{outline:2px solid var(--tone,#ffb14
 }
 @media(prefers-reduced-motion:no-preference){
  a img{transition:transform .5s cubic-bezier(.22,1,.36,1)}
- a:hover img,a:focus-visible img{transform:scale(1.04)}
+ a:not(#about):hover img,a:not(#about):focus-visible img{transform:scale(1.04)}
 }
 @media(max-width:900px){
  body{padding:24px 0}
@@ -64,7 +74,7 @@ a:hover,a:focus-visible,select:focus-visible{outline:2px solid var(--tone,#ffb14
  .language{max-width:42%}
  select{font-size:14px;padding-inline:12px 32px}
  .language svg{right:10px}
- #games img{object-position:50% 33%}
+ 
 }
 @media(max-width:360px){
  header img{width:32px;height:32px}
@@ -84,11 +94,58 @@ a:hover,a:focus-visible,select:focus-visible{outline:2px solid var(--tone,#ffb14
  .title::after{width:16px;height:16px}
  .caption{font-size:14px;line-height:20px}
 }
+/* Single portrait in the existing masthead. All three destinations stay visible. */
+:root{--mast:clamp(152px,25svh,248px);--gap:16px}
+body{padding-block:16px 32px}
+header{isolation:isolate;position:relative;height:var(--mast);margin-bottom:var(--gap);border-radius:16px;overflow:hidden;background:#0a0a0c;padding-inline:clamp(24px,4vw,56px);gap:16px}
+header .portrait{position:absolute;z-index:-1;inset:0 auto 0 56%;transform:translateX(-50%);height:100%;width:min(53%,calc(var(--mast) * 2.33));object-fit:cover;object-position:50% 26%;mask-image:linear-gradient(90deg,transparent,#000 24%,#000 82%,transparent)}
+header h1{font-size:clamp(32px,4vw,56px);line-height:1.1;white-space:nowrap}
+header .brand{width:48px;height:48px}
+header .language{flex-shrink:0}
+header select{background:#101415e6}
+nav a{height:clamp(384px,calc(100svh - var(--mast) - var(--gap) - 48px),760px)}
+#about{background:#071416}
+#about::before{background:linear-gradient(transparent 24%,#07141644 47%,#071416f0 74%,#071416 97%)}
+@media(max-width:900px){#about::before{background:linear-gradient(transparent 12%,#07141644 36%,#071416eb 68%,#071416 98%)}}
+@media(max-width:900px){
+ :root{--mast:clamp(128px,20svh,200px);--gap:12px}
+ body{padding-block:12px 16px}
+ header{padding-inline:24px}
+ header h1{font-size:30px}
+ header .brand{width:32px;height:32px}
+ header .portrait{width:min(54%,calc(var(--mast) * 2.33));inset:0 auto 0 57%;object-position:50% 27%}
+ nav a{height:clamp(124px,calc((100svh - var(--mast) - 64px)/3),320px);min-height:124px}
+}
+@media(max-width:640px){
+ header{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;align-content:center;gap:12px 8px;padding:16px}
+ header .portrait{width:min(98%,calc(var(--mast) * 2.33));inset:0 auto 0 66%;object-position:50% 27%;mask-image:linear-gradient(90deg,transparent,#000 43%)}
+ header h1{font-size:clamp(20px,6vw,28px)}
+ header .brand{width:28px;height:28px}
+ header .language{grid-column:1/-1;margin:0;width:fit-content;max-width:60%}
+ header select{min-height:40px}
+}
+@media(max-height:550px) and (min-width:600px){
+ :root{--mast:96px}
+ body{padding:8px 0}
+ header{display:flex;gap:12px}
+ header .language{margin-left:auto}
+ header h1{font-size:24px}
+ header .portrait{width:calc(var(--mast)*2.33);inset:0 auto 0 56%;object-position:50% 28%;mask-image:linear-gradient(90deg,transparent,#000 25%,#000 80%,transparent)}
+ nav a{min-height:176px;height:calc(100svh - var(--mast) - 32px)}
+}
+@media(max-width:360px){
+ header{padding:12px}
+ header .brand{width:24px;height:24px}
+ .title{font-size:18px}
+ nav a{padding:12px}
+}
+
 </style>
 </head>
 <body>
 <header>
- <img width="40" height="40" src="w-dark.svg" alt="">
+ <img class="portrait" src="wenjie.jpg" alt="" width="1024" height="1536" fetchpriority="high">
+ <img class="brand" width="40" height="40" src="w-dark.svg" alt="">
  <h1>Wenjie Lu</h1>
  <div class="language" hidden>
  <select aria-label="Language">
@@ -103,15 +160,15 @@ a:hover,a:focus-visible,select:focus-visible{outline:2px solid var(--tone,#ffb14
 </header>
 <main>
 <nav>
- <a id="civil" href="https://luwenjieph-cyber.github.io/wenjie-portfolio/#civil">
+ <a id="civil" href="https://luwenjieph-cyber.github.io/wenjie-portfolio/civil.html">
   <img src="grading.webp" alt="">
   <span class="title">Civil Engineering</span>
   <span class="caption">Site experience and projects</span>
  </a>
- <a id="games" href="https://luwenjieph-cyber.github.io/wenjie-portfolio/#games">
-  <img src="fogbound-play.webp" alt="">
-  <span class="title">Game Development</span>
-  <span class="caption">Game design and technical art</span>
+ <a id="about" href="https://luwenjieph-cyber.github.io/wenjie-portfolio/">
+  <img src="cv-page.png?v=qr1" alt="">
+  <span class="title">About Wenjie</span>
+  <span class="caption">CV, experience and selected work</span>
  </a>
  <a id="arcade" href="https://luwenjieph-cyber.github.io/wenjie-games/index.html?lang=en">
   <img src="mistwatch-play.webp" alt="">
@@ -121,14 +178,19 @@ a:hover,a:focus-visible,select:focus-visible{outline:2px solid var(--tone,#ffb14
 </nav>
 </main>
 <script>
+if(location.protocol==='file:'){
+ document.getElementById('civil').href='../wenjie-portfolio/civil.html';
+ document.getElementById('about').href='../wenjie-portfolio/index.html';
+ document.getElementById('arcade').href='../wenjie-games/index.html?lang=en';
+}
 const picker=document.querySelector('select');
 const labels=[...document.querySelectorAll('nav .title,nav .caption')];
 const copy={
  'en-NZ':['Language',...labels.map(el=>el.textContent)],
- 'zh-Hans':['语言','土木工程','现场经历与工程项目','游戏开发','游戏设计与技术美术作品','在线游戏厅','直接在浏览器里玩游戏'],
- mi:['Reo','Pūkaha ā iwi','Ngā wheako me ngā kaupapa','Whanaketanga kēmu','Hoahoa kēmu me te toi hangarau','Whare kēmu','Tākaro ki tō pūtirotiro'],
- es:['Idioma','Ingeniería civil','Experiencia en obra y proyectos','Desarrollo de juegos','Diseño de juegos y arte técnico','Sala de juegos','Juega en tu navegador'],
- hi:['भाषा','सिविल इंजीनियरिंग','साइट का अनुभव और प्रोजेक्ट','गेम डेवलपमेंट','गेम डिज़ाइन और तकनीकी कला','ऑनलाइन आर्केड','ब्राउज़र में गेम खेलें']
+ 'zh-Hans':['语言','土木工程','现场经历与工程项目','个人介绍','简历、工作经历与代表作品','在线游戏厅','直接在浏览器里玩游戏'],
+ mi:['Reo','Pūkaha ā iwi','Ngā wheako me ngā kaupapa','Mō Wenjie','CV, wheako me ngā mahi tīpako','Whare kēmu','Tākaro ki tō pūtirotiro'],
+ es:['Idioma','Ingeniería civil','Experiencia en obra y proyectos','Sobre Wenjie','CV, experiencia y proyectos','Sala de juegos','Juega en tu navegador'],
+ hi:['भाषा','सिविल इंजीनियरिंग','साइट का अनुभव और प्रोजेक्ट','वेनजी का परिचय','सीवी, अनुभव और चुनिंदा काम','ऑनलाइन आर्केड','ब्राउज़र में गेम खेलें']
 };
 function render(lang){
  if(!Object.hasOwn(copy,lang))return;
@@ -137,6 +199,9 @@ function render(lang){
  picker.setAttribute('aria-label',language);
  labels.forEach((el,i)=>el.textContent=text[i]);
  document.title='Wenjie Lu | '+[text[0],text[2],text[4]].join(' · ');
+ if(location.protocol==='file:'){
+  for(const item of document.querySelectorAll('#about,#civil'))item.search='?lang='+encodeURIComponent(lang);
+ }
  document.querySelector('#arcade').search='?lang='+({'zh-Hans':'zh',es:'es'}[lang]||'en');
 
 }
