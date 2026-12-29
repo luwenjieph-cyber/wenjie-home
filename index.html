@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wenjie Lu | Civil Engineering, CV &amp; Online Arcade</title>
-<meta name="description" content="Browse Wenjie Lu’s civil engineering projects, read his CV or play games online.">
+<title>Wenjie Lu | Civil Engineering, CV, Program Development &amp; Online Arcade</title>
+<meta name="description" content="Explore Wenjie Lu’s civil engineering projects, CV, software development and browser games.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#101415">
 <link rel="canonical" href="https://luwenjieph-cyber.github.io/wenjie-home/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://luwenjieph-cyber.github.io/wenjie-home/">
-<meta property="og:title" content="Wenjie Lu | Civil Engineering, CV &amp; Online Arcade">
-<meta property="og:description" content="Browse my engineering projects, read my CV or play a game in your browser.">
-<meta property="og:image" content="https://luwenjieph-cyber.github.io/wenjie-home/preview.jpg">
+<meta property="og:title" content="Wenjie Lu | Civil Engineering, CV, Program Development &amp; Online Arcade">
+<meta property="og:description" content="Explore my civil engineering work, CV, apps, websites and browser games.">
+<meta property="og:image" content="https://luwenjieph-cyber.github.io/wenjie-home/preview.jpg?v=four">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Wenjie Lu — Civil Engineering, CV and Online Arcade">
+<meta property="og:image:alt" content="Wenjie Lu — Civil Engineering, CV, Program Development and Online Arcade">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="w-32.png" sizes="32x32">
 <link rel="icon" href="w-dark.svg" type="image/svg+xml">
@@ -94,7 +94,7 @@ a:hover,a:focus-visible,select:focus-visible{outline:2px solid var(--tone,#ffb14
  .title::after{width:16px;height:16px}
  .caption{font-size:14px;line-height:20px}
 }
-/* Single portrait in the existing masthead. All three destinations stay visible. */
+/* Single portrait in the existing masthead. All four destinations stay visible. */
 :root{--mast:clamp(152px,25svh,248px);--gap:16px}
 body{padding-block:16px 32px}
 header{isolation:isolate;position:relative;height:var(--mast);margin-bottom:var(--gap);border-radius:16px;overflow:hidden;background:#0a0a0c;padding-inline:clamp(24px,4vw,56px);gap:16px}
@@ -140,6 +140,72 @@ nav a{height:clamp(384px,calc(100svh - var(--mast) - var(--gap) - 48px),760px)}
  nav a{padding:12px}
 }
 
+/* The portrait and CV keep their existing upright layout. */
+#program{background-color:#10202a;--tone:#ffb149}
+#program:before{background:linear-gradient(transparent 33%,#06102466 62%,#060b10 97%)}
+#arcade img{width:100%;height:100%;inset:0;object-fit:cover;object-position:50% 29%}
+#arcade:before{background:linear-gradient(transparent 31%,#070d145e 60%,#060b10f5 94%)}
+nav a{flex:1 1 0;padding:clamp(16px,1.45vw,24px);gap:0}
+.title{font-size:clamp(19px,1.56vw,24px);gap:8px;line-height:1.16}
+.title::after{height:16px;width:16px}
+.caption{font-size:clamp(14px,1.06vw,16px);line-height:1.45;margin-top:10px}
+@media(min-width:981px) and (max-height:760px){
+}
+@media(min-width:641px) and (max-width:980px) and (min-height:551px){
+ :root{--mast:clamp(128px,20svh,200px);--gap:12px}
+ body{padding:12px 0 16px}
+ nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ nav a{height:clamp(192px,calc((100svh - var(--mast) - 52px)/2),480px);min-height:192px;padding:20px}
+ .title{font-size:22px}
+ .caption{font-size:14px;margin-top:6px}
+ #about::before,#arcade:before,#program:before{background:linear-gradient(transparent 14%,#07141660 45%,#071416eb 77%,#071416)}
+}
+@media(max-width:640px) and (min-height:551px),(max-width:599px){
+ nav{gap:10px}
+ nav a{height:clamp(100px,calc((100svh - var(--mast) - 70px)/4),270px);min-height:100px;flex:auto;padding:16px}
+ .title{font-size:clamp(19px,5.4vw,24px);gap:8px}
+ .caption{font-size:14px;margin-top:4px;line-height:1.35}
+ #about:before,#program:before{background:linear-gradient(transparent 4%,#07141666 28%,#071416ef 71%,#071416 98%)}
+ #arcade:before{background:linear-gradient(transparent 16%,#07141666 48%,#071416ed 95%),linear-gradient(90deg,#07141699,transparent 63%)}
+ #arcade img{object-position:65% 90%}
+ #civil:before{background:linear-gradient(transparent 5%,#060b1082 43%,#060b10f5)}
+}
+@media(max-width:375px),(max-width:640px) and (max-height:710px){
+ nav a{padding:12px 16px}
+ .title{font-size:18px}
+ .caption{font-size:13px}
+}
+@media(max-height:550px) and (min-width:600px){
+ nav{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+ nav a{padding:12px;min-height:172px}
+ .title{font-size:clamp(15px,2vw,19px);gap:4px}
+ .caption{font-size:12px;line-height:1.3;margin-top:6px}
+ .title::after{height:12px;width:12px}
+ #program:before,#about:before{background:linear-gradient(transparent,#071416a3 42%,#071416f7 78%)}
+}
+
+
+#about img{mask-image:linear-gradient(black 55%,transparent 99%)}
+#program img{object-position:78% 39%}
+#program::before{background:linear-gradient(transparent 46%,rgba(5,13,18,.13) 62%,#060b10fa 97%)}
+.title{font-weight:700;overflow-wrap:anywhere}
+@media(min-width:600px) and (max-width:700px) and (max-height:550px){
+ nav a{padding:12px 8px}
+ .title{font-size:14px}
+ #program:lang(mi) .title::after{display:none}
+}
+@media(max-width:640px){
+ #program img{object-position:50% 21%}
+ #program:before{background:linear-gradient(transparent 5%,#07141650 32%,#071416ea 77%,#071416)}
+ #about:before{background:linear-gradient(transparent 12%,#07141650 36%,#071416e8 70%,#071416)}
+}
+@media(max-width:599px) and (max-height:600px){
+ :root{--mast:112px;--gap:8px}
+ nav{gap:8px}
+ nav a{height:calc((100svh - var(--mast) - 58px)/4);min-height:89px;padding:10px 14px}
+ body{padding-block:10px 12px}
+ header{gap:8px}
+}
 </style>
 </head>
 <body>
@@ -167,11 +233,16 @@ nav a{height:clamp(384px,calc(100svh - var(--mast) - var(--gap) - 48px),760px)}
  </a>
  <a id="about" href="https://luwenjieph-cyber.github.io/wenjie-portfolio/">
   <img src="cv-page.png?v=qr1" alt="">
-  <span class="title">About Wenjie</span>
-  <span class="caption">CV, experience and selected work</span>
+  <span class="title">CV</span>
+  <span class="caption">experience &amp; Selected work</span>
+ </a>
+ <a id="program" href="https://luwenjieph-cyber.github.io/wenjie-portfolio/program.html">
+  <img src="workbench.webp" alt="">
+  <span class="title">Program Development</span>
+  <span class="caption">Apps, websites and games</span>
  </a>
  <a id="arcade" href="https://luwenjieph-cyber.github.io/wenjie-games/index.html?lang=en">
-  <img src="mistwatch-play.webp" alt="">
+  <picture><source media="(max-width:640px) and (min-height:551px), (max-width:599px)" srcset="fogbound-banner.webp"><img src="fogbound-keyart.webp" alt=""></picture>
   <span class="title">Online Arcade</span>
   <span class="caption">Play games in your browser</span>
  </a>
@@ -181,16 +252,17 @@ nav a{height:clamp(384px,calc(100svh - var(--mast) - var(--gap) - 48px),760px)}
 if(location.protocol==='file:'){
  document.getElementById('civil').href='../wenjie-portfolio/civil.html';
  document.getElementById('about').href='../wenjie-portfolio/index.html';
+ document.getElementById('program').href='../wenjie-portfolio/program.html';
  document.getElementById('arcade').href='../wenjie-games/index.html?lang=en';
 }
 const picker=document.querySelector('select');
 const labels=[...document.querySelectorAll('nav .title,nav .caption')];
 const copy={
  'en-NZ':['Language',...labels.map(el=>el.textContent)],
- 'zh-Hans':['语言','土木工程','现场经历与工程项目','个人介绍','简历、工作经历与代表作品','在线游戏厅','直接在浏览器里玩游戏'],
- mi:['Reo','Pūkaha ā iwi','Ngā wheako me ngā kaupapa','Mō Wenjie','CV, wheako me ngā mahi tīpako','Whare kēmu','Tākaro ki tō pūtirotiro'],
- es:['Idioma','Ingeniería civil','Experiencia en obra y proyectos','Sobre Wenjie','CV, experiencia y proyectos','Sala de juegos','Juega en tu navegador'],
- hi:['भाषा','सिविल इंजीनियरिंग','साइट का अनुभव और प्रोजेक्ट','वेनजी का परिचय','सीवी, अनुभव और चुनिंदा काम','ऑनलाइन आर्केड','ब्राउज़र में गेम खेलें']
+ 'zh-Hans':['语言','土木工程','现场经历与工程项目','CV','工作经历与代表作品','程序开发','应用、网站与游戏开发','在线游戏厅','直接在浏览器里玩游戏'],
+ mi:['Reo','Pūkaha ā iwi','Ngā wheako me ngā kaupapa','CV','Wheako me ngā mahi tīpako','Whanaketanga pūmanawa','Taupānga, paetukutuku me ngā kēmu','Whare kēmu','Tākaro ki tō pūtirotiro'],
+ es:['Idioma','Ingeniería civil','Experiencia en obra y proyectos','CV','Experiencia y proyectos','Desarrollo de software','Aplicaciones, webs y juegos','Sala de juegos','Juega en tu navegador'],
+ hi:['भाषा','सिविल इंजीनियरिंग','साइट का अनुभव और प्रोजेक्ट','CV','अनुभव और चुनिंदा काम','प्रोग्राम विकास','ऐप, वेबसाइट और गेम','ऑनलाइन आर्केड','ब्राउज़र में गेम खेलें']
 };
 function render(lang){
  if(!Object.hasOwn(copy,lang))return;
@@ -198,9 +270,9 @@ function render(lang){
  picker.value=document.documentElement.lang=lang;
  picker.setAttribute('aria-label',language);
  labels.forEach((el,i)=>el.textContent=text[i]);
- document.title='Wenjie Lu | '+[text[0],text[2],text[4]].join(' · ');
+ document.title='Wenjie Lu | '+[text[0],text[2],text[4],text[6]].join(' · ');
  if(location.protocol==='file:'){
-  for(const item of document.querySelectorAll('#about,#civil'))item.search='?lang='+encodeURIComponent(lang);
+  for(const item of document.querySelectorAll('#about,#civil,#program'))item.search='?lang='+encodeURIComponent(lang);
  }
  document.querySelector('#arcade').search='?lang='+({'zh-Hans':'zh',es:'es'}[lang]||'en');
 
